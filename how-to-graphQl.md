@@ -1,3 +1,9 @@
+
+1. add what you need in the `schema.graphql` file   
+
+
+
+
 ```
 type Query {
   item(where: ItemWhereUniqueInput!): Item
